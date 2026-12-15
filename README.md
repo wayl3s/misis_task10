@@ -10,6 +10,10 @@
 
 ![alt](photochki/sequence_diagram.jpg)
 
+Диаграмма активности
+
+![alt](photochki/activity_diagram.jpg)
+
 Диаграмма классов
 
 ![alt](photochki/class_diagram.jpg)
